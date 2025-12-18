@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/xuyang/src/DesignPattern/build",
+  "command": "/usr/bin/g++ -g -o State/CMakeFiles/StateApp.dir/Application.cpp.o -c /home/xuyang/src/DesignPattern/State/Application.cpp",
+  "file": "/home/xuyang/src/DesignPattern/State/Application.cpp",
+  "output": "State/CMakeFiles/StateApp.dir/Application.cpp.o"
+}
+]

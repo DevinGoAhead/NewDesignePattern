@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/xuyang/src/DesignPattern/build/debug",
+  "command": "/usr/bin/g++ -I/home/xuyang/src/DesignPattern/state/include -g -o state/src/CMakeFiles/State.dir/State.cpp.o -c /home/xuyang/src/DesignPattern/state/src/State.cpp",
+  "file": "/home/xuyang/src/DesignPattern/state/src/State.cpp",
+  "output": "state/src/CMakeFiles/State.dir/State.cpp.o"
+},
+{
+  "directory": "/home/xuyang/src/DesignPattern/build/debug",
+  "command": "/usr/bin/g++ -I/home/xuyang/src/DesignPattern/state/include -g -o state/src/CMakeFiles/State.dir/Gumball.cpp.o -c /home/xuyang/src/DesignPattern/state/src/Gumball.cpp",
+  "file": "/home/xuyang/src/DesignPattern/state/src/Gumball.cpp",
+  "output": "state/src/CMakeFiles/State.dir/Gumball.cpp.o"
+},
+{
+  "directory": "/home/xuyang/src/DesignPattern/build/debug",
+  "command": "/usr/bin/g++ -g -o state/CMakeFiles/StateApp.dir/Application.cpp.o -c /home/xuyang/src/DesignPattern/state/Application.cpp",
+  "file": "/home/xuyang/src/DesignPattern/state/Application.cpp",
+  "output": "state/CMakeFiles/StateApp.dir/Application.cpp.o"
+}
+]

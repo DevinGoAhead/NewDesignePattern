@@ -1,0 +1,17 @@
+BasedOnStyle: LLVM
+UseTab: ForIndentation
+TabWidth: 2
+IndentWidth: 2
+BinPackArguments: false
+ContinuationIndentWidth: 2
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterControlStatement: true # 控制 if/for/while 等后的 else 换行
+  AfterFunction: false
+  AfterStruct: false
+  AfterClass: false
+  AfterEnum: false
+  AfterUnion: false
+  BeforeLambdaBody: false
+  BeforeWhile: false
+  IndentBraces: false

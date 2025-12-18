@@ -1,0 +1,5 @@
+/home/xuyang/src/DesignPattern/build/CMakeFiles/edit_cache.dir
+/home/xuyang/src/DesignPattern/build/CMakeFiles/rebuild_cache.dir
+/home/xuyang/src/DesignPattern/build/State/CMakeFiles/StateApp.dir
+/home/xuyang/src/DesignPattern/build/State/CMakeFiles/edit_cache.dir
+/home/xuyang/src/DesignPattern/build/State/CMakeFiles/rebuild_cache.dir
